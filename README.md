@@ -1,5 +1,7 @@
 # bugsearch：已知 Bug 裂变与范围内主动发现
 
+> 相关项目：[buggraph](https://github.com/ykghl123/buggraph)（BugGraph 建图 skill）、[bugsearch-hackathon](https://github.com/ykghl123/bugsearch-hackathon)（缺陷种子裂变 Agent）。
+
 将整个 `bugsearch/` 目录一起部署，分析仅依赖 Python 3.12+ 标准库。默认不执行任何业务代码。分析成功生成 `RD方案.md`（方案格式另有 `plan.json`），stdout 为 JSON。已知 Bug 的 legacy/off 和 legacy/static 保留原 stdout 字段，静态结论见报告。主动发现、动态验证、裂变会话或 fusion/static 可查看 `conclusions`：`confirmed_bugs` 按独立修复根因去重，`root_groups` 含未决组；`deviations` 是 `leads` 中的静态偏差，回归范围可与线索交叉。
 
 本仓库不包含三图数据、业务源码或运行产物；`test_*.py` 和 `compare_*.py` 中的代码片段均为运行时临时生成的合成最小样例。请勿将图谱文件、`plan.json`、`verify_tasks.json`、`verdicts.json`、`RD方案*.md` 等分析产物提交到公开仓库。
