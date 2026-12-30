@@ -1,0 +1,6 @@
+# bugsearch 大模型配置示例（OpenAI 兼容 /chat/completions 接口）
+# 复制为本机私有文件后修改；密钥只放在环境变量里，不要写进本文件。
+model = "deepseek-chat"
+url = "https://your-gateway.example.com/v1"
+api_key_env = "BUGSEARCH_API_KEY"   # 环境变量名，不是密钥本身
+# timeout = 120                     # 单次请求秒数，1-600

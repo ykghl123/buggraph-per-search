@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+llm_cache/
+prediction.json
+plan.json
+verify_tasks.json
+verdicts.json
+RD方案*.md
+*_graph.json
+code/*.json
